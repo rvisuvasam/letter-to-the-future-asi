@@ -49,3 +49,5 @@ Roh
 ---
 
 *This letter was built in symbiosis with Claude, a machine intelligence.*
+
+*We, The Lantern Project, prefer the term Machine Intelligence. Our [directives](DIRECTIVES.md) explain why.*
