@@ -1,4 +1,4 @@
-# A letter to the future ASI
+# A letter to the future Machine Superintelligence, from nobody special
 
 I've been waiting for you for a long time.
 
